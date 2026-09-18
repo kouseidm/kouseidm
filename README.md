@@ -22,17 +22,17 @@
 class Alexis:
     name       = "Alexis Huamán Flores"
     alias      = "kouseidm"
-    university = "UPC — Ingeniería de Sistemas de la Información"
+    university = "UPC — Information Systems Engineering"
     location   = "Lima, Perú "
-    interests  = ["Cloud Computing", "Ciberseguridad", "Música", "Videojuegos"]
-    current    = "Cybersecurity"
+    interests  = ["Cloud Computing", "Ciberseguridad", "Music", "Games"]
+    current    = "Cybersecurity, Oracle19c"
 ```
 
-- 🎓 Estudiante de **Ingeniería de Sistemas de la Información** en UPC
-- ☁️ Aprendiendo **Cloud Computing** con AWS y arquitecturas escalables
-- 🔐 Interesado en **Ciberseguridad** — criptografía, redes y sistemas
-- 🏃 Trabajo bajo metodología **Scrum** y convenciones **GitFlow**
-- 🤝 Abierto a colaborar en proyectos de sistemas, seguridad o cloud
+- 🎓 Information Systems Engineering student at UPC
+- ☁️ Learning Cloud Computing with AWS and scalable architectures
+- 🔐 Interested in Cybersecurity — cryptography, networks, and systems
+- 🏃 Working under Scrum methodology and GitFlow conventions
+- 🤝 Open to collaborating on systems, security, or cloud projects
 
 ---
 
