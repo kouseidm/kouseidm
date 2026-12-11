@@ -80,16 +80,6 @@ class Alexis:
 
 ---
 
-## Featured Project
-
-### 🔐 RSA Encryption App
-> Implementación de cifrado RSA desde cero en Python con interfaz gráfica.
-> Encriptación carácter a carácter usando ASCII, codificación Base64 y validación de claves.
-
-[![Repo](https://img.shields.io/badge/Ver_Repositorio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kouseidm/RSA---Encriptacion)
-
----
-
 <div align="center">
 
 *"It is the end."*
